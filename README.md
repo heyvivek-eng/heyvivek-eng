@@ -4,8 +4,9 @@
 
 
 <a href="https://github.com/whiteSHADOW1234/TypingSVG">
-  <img src="https://typingsvg.vercel.app/api/svg?lines=%5B%7B%22text%22%3A%22I%27m+Vivek+Chauhan%22%7D%2C%7B%22text%22%3A%22Aspiring+AI%2FML+Engineer%22%7D%2C%7B%22text%22%3A%22Python+Developer%22%7D%2C%7B%22text%22%3A%22Data+Science+Enthusiast%22%7D%2C%7B%22text%22%3A%22Building+Real+World+Projects%22%7D%5D&color=00FF00" alt="Typing SVG" />
+  <img src="https://typingsvg.vercel.app/api/svg?lines=%5B%7B%22text%22%3A%22I%27m+Vivek+Chauhan%22%7D%2C%7B%22text%22%3A%22Aspiring+AI%2FML+Engineer%22%7D%2C%7B%22text%22%3A%22Python+Developer%22%7D%2C%7B%22text%22%3A%22Data+Science+Enthusiast%22%7D%2C%7B%22text%22%3A%22Building+Real+World+Projects%22%7D%5D&color=00FF00&width=700&height=80" alt="Typing SVG" />
 </a>
+
 
 
 # 💻 Tech Stack:
